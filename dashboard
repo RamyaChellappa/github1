@@ -1,0 +1,16 @@
+function Dashboard() {
+  return (
+    <div style={{ padding: "20px" }}>
+      <h1>Payroll Management System</h1>
+      <h2>Dashboard</h2>
+
+      <div>
+        <p>Total Employees: 25</p>
+        <p>Monthly Payroll: ₹5,00,000</p>
+        <p>Present Today: 20</p>
+      </div>
+    </div>
+  );
+}
+
+export default Dashboard;
